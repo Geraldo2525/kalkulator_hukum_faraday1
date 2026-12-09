@@ -1,0 +1,1 @@
+# kalkulator_hukum_faraday1
